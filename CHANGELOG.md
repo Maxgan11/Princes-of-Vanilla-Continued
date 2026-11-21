@@ -7,6 +7,14 @@ Newest on top. Same notes as on the [Workshop page](https://steamcommunity.com/s
 - Fixed ...
 -->
 
+## 2026-11-21
+
+- Updated for CK3 1.21 (Silk & Silver) and Princes of Darkness 1.21: vanilla 1.21 characters and titles (merchant families, communes), districts, struggles.
+- Counties now show their vanilla faiths right from the character selection screen (World of Secrets / World of Corruption).
+- Mortals no longer follow supernatural faiths (generated barons, landless characters, mercenaries, the "Greed" ruler near Tibet).
+- New Supernatural Characters rule: Canon Only keeps PoD's named characters as landless wanderers, with no random supernaturals.
+- Mortal Rabble Size "Vanilla" updated to the 1.21 levy values.
+
 ## 2026-11-08
 
 - Fixed rulers starting far above their domain limit with almost no levies (new Historical Demesne rule, on by default).

@@ -10,8 +10,8 @@ The original Princes of Vanilla was abandoned, so I picked it up, updated it for
 
 ## Compatibility
 
-- Crusader Kings III 1.20.1.2 "Crozier" / By God Alone
-- Princes of Darkness 1.20.1
+- Crusader Kings III 1.21.0.3 / Silk & Silver
+- Princes of Darkness 1.21.0
 
 ## Load order
 
@@ -34,9 +34,12 @@ Don't use it with the older Princes of Vanilla submods.
 - *Supernatural Dominance*: what the vanilla rulers become at game start.
 - *Historical Demesne* (on by default): rulers keep their historical lands without domain penalties.
 - *Mortal Rabble Size*: keep PoD's small levies, or get vanilla-sized armies.
+- *Supernatural Characters*: with *Canon Only*, PoD's named characters (Charon, Fachan, the canon vampires...) stay around as landless wanderers, but no random supernaturals show up. In World of Shadow, historical rulers also stay mortal and counties keep their vanilla faiths.
 - *Mortals Lifestyle XP boosts*: lifestyle XP closer to vanilla.
 
-Tip: World of Secrets + Mortal: The Innocent gives you a vanilla-like world where you're the only creature.
+Tips:
+- World of Secrets + Mortal: The Innocent gives you a vanilla-like world where you're the only creature.
+- World of Shadow + Supernatural Characters: Canon Only gives you a normal world that still has PoD's named characters.
 
 ## Screenshots
 
