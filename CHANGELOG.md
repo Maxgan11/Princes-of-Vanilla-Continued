@@ -7,6 +7,11 @@ Newest on top. Same notes as on the [Workshop page](https://steamcommunity.com/s
 - Fixed ...
 -->
 
+## 2026-11-22
+
+- Fixed Roman Rite showing up all over Tibet and Central Asia in 867 (a placeholder in PoD 1.21's history): counties with a normal faith now get their real vanilla faith in every world setting.
+- Mortal: The Innocent now keeps your own character mortal too (you could start as a vampire in Paris in World of Shadow). Use the ruler designer or PoD's character creation to play a supernatural.
+
 ## 2026-11-21
 
 - Updated for CK3 1.21 (Silk & Silver) and Princes of Darkness 1.21: vanilla 1.21 characters and titles (merchant families, communes), districts, struggles.
