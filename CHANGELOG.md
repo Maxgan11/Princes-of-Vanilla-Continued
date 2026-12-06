@@ -7,6 +7,14 @@ Newest on top. Same notes as on the [Workshop page](https://steamcommunity.com/s
 - Fixed ...
 -->
 
+## 2026-12-06
+
+- Updated for CK3 1.21.1 and Princes of Darkness 1.21.1. This fixes the lag and the thousands of errors at game start: the mod was still shipping some 1.21.0 game files (game start, governments...) on top of the patch.
+
+## 2026-11-26
+
+- New Elder Vampires rule: keep the 4th generation vampires (Mithras, Zao-xue...), or the 3rd and 4th (Saulot and Tremere). Default unchanged: both are removed at game start.
+
 ## 2026-11-22
 
 - Fixed Roman Rite showing up all over Tibet and Central Asia in 867 (a placeholder in PoD 1.21's history): counties with a normal faith now get their real vanilla faith in every world setting.

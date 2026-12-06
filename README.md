@@ -10,8 +10,8 @@ The original Princes of Vanilla was abandoned, so I picked it up, updated it for
 
 ## Compatibility
 
-- Crusader Kings III 1.21.0.3 / Silk & Silver
-- Princes of Darkness 1.21.0
+- Crusader Kings III 1.21.1 / Silk & Silver
+- Princes of Darkness 1.21.1
 
 ## Load order
 
@@ -35,6 +35,7 @@ Don't use it with the older Princes of Vanilla submods.
 - *Historical Demesne* (on by default): rulers keep their historical lands without domain penalties.
 - *Mortal Rabble Size*: keep PoD's small levies, or get vanilla-sized armies.
 - *Supernatural Characters*: with *Canon Only*, PoD's named characters (Charon, Fachan, the canon vampires...) stay around as landless wanderers, but no random supernaturals show up. In World of Shadow, historical rulers also stay mortal and counties keep their vanilla faiths.
+- *Elder Vampires*: the 3rd and 4th generation vampires are removed at game start by default; you can keep the 4th generation (Mithras, Zao-xue...), or both (Saulot and Tremere are the only 3rd gen still active).
 - *Mortals Lifestyle XP boosts*: lifestyle XP closer to vanilla.
 
 Tips:
