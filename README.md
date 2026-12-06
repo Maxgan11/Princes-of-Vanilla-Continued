@@ -1,4 +1,4 @@
-![Princes of Vanilla Continued](images/banner.png)
+![Princes of Vanilla Continued](images/banner.jpg)
 
 # Princes of Vanilla Continued
 
@@ -44,11 +44,10 @@ Tips:
 
 ## Screenshots
 
-Coming soon.
-
-<!-- Put screenshots in the images/ folder and add them here, for example:
-![Bookmark selection](images/bookmarks.png)
--->
+![The vanilla bookmarks](images/feature_dates.jpg)
+![Rulers can be Kindred](images/feature_kindred.jpg)
+![Vampire faiths in France](images/feature_faiths.jpg)
+![New game rules](images/feature_rules.jpg)
 
 ## Changes
 
